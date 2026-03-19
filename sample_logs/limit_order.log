@@ -1,0 +1,8 @@
+# Sample limit order log placeholder
+# This file demonstrates the kind of log output generated when a LIMIT order is placed.
+#
+# Example entries:
+# [2026-03-19 12:00:00,000] [INFO] [bot.orders] - Placing LIMIT SELL order | symbol=ETHUSDT qty=0.01 price=3000
+# [2026-03-19 12:00:00,001] [DEBUG] [bot.client] - Request params (pre-sign): {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 3000, 'timeInForce': 'GTC'}
+# [2026-03-19 12:00:00,500] [DEBUG] [bot.client] - Response status: 200
+# [2026-03-19 12:00:00,501] [DEBUG] [bot.client] - Response body: {"orderId": 789012, "symbol": "ETHUSDT", ...}

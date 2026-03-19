@@ -1,0 +1,15 @@
+# Secrets
+.env
+
+# Runtime logs (auto-created)
+logs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/

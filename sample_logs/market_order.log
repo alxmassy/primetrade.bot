@@ -1,0 +1,8 @@
+# Sample market order log placeholder
+# This file demonstrates the kind of log output generated when a MARKET order is placed.
+#
+# Example entries:
+# [2026-03-19 12:00:00,000] [INFO] [bot.orders] - Placing MARKET BUY order | symbol=BTCUSDT qty=0.001
+# [2026-03-19 12:00:00,001] [DEBUG] [bot.client] - Request params (pre-sign): {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+# [2026-03-19 12:00:00,500] [DEBUG] [bot.client] - Response status: 200
+# [2026-03-19 12:00:00,501] [DEBUG] [bot.client] - Response body: {"orderId": 123456, "symbol": "BTCUSDT", ...}
